@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" role="img" aria-labelledby="title desc">
+  <title id="title">Sticker Flood</title>
+  <desc id="desc">An interactive WebGL sticker playground, shown as colorful stickers flowing across a lavender canvas.</desc>
+  <defs>
+    <filter id="cut" x="-35%" y="-35%" width="170%" height="190%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="edge" />
+      <feFlood flood-color="#fff" result="white" />
+      <feComposite in="white" in2="edge" operator="in" result="border" />
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur" />
+      <feOffset in="blur" dy="5" result="shadow" />
+      <feFlood flood-color="#17121f" flood-opacity=".28" result="shade" />
+      <feComposite in="shade" in2="shadow" operator="in" result="shadow-color" />
+      <feMerge>
+        <feMergeNode in="shadow-color" />
+        <feMergeNode in="border" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .outline { stroke: #121212; stroke-width: 3.2; stroke-linejoin: round; stroke-linecap: round; }
+      .sticker { filter: url(#cut); }
+    </style>
+  </defs>
+  <rect width="1440" height="420" fill="#e4deff" />
+  <circle cx="1150" cy="126" r="112" fill="#f5f1ff" />
+  <circle cx="1150" cy="126" r="80" fill="none" stroke="#d7ccff" stroke-width="2" />
+  <text x="720" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="5" fill="#7458d8">INTERACTIVE WEBGL PLAYGROUND</text>
+  <text x="720" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-3" fill="#17121f">STICKER FLOOD</text>
+  <text x="720" y="197" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="500" fill="#675e78">Colorful stickers, flowing like water.</text>
+
+  <g class="sticker" transform="translate(12 270) rotate(-14 50 50)">
+    <path d="M26 22C14 56 38 84 80 78c6-1 6-8 0-9-28 1-44-19-42-45z" fill="#ffd84a" class="outline" />
+    <path d="M28 36c0 18 12 32 34 37" fill="none" stroke="#e8a92a" stroke-width="3" stroke-linecap="round" />
+    <path d="m27 23-3-10 11-1 3 11z" fill="#7a5222" class="outline" />
+  </g>
+  <g class="sticker" transform="translate(102 285) rotate(9 50 50)">
+    <circle cx="50" cy="50" r="38" fill="#d99a5b" class="outline" />
+    <path d="M16 46c4-20 20-30 34-30 20 0 34 14 34 32-4 6-8 2-12 6s-8 8-14 4-10-2-14 0-10 4-14 0-8-6-14-12z" fill="#ff6fb5" class="outline" />
+    <circle cx="50" cy="50" r="11" fill="#d99a5b" class="outline" />
+    <path d="m30 30 5 3m29-7-2 6m10 12 6-2m-40 20-5 3m-4-21 6-1m24 21 2 6" stroke="#fff" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+  <g class="sticker" transform="translate(205 300) rotate(-8 50 50)">
+    <path d="M50 86C20 66 9 47 17 30c8-15 26-14 33 1 7-15 25-16 33-1 8 17-3 36-33 56z" fill="#ff2d55" class="outline" />
+    <path d="M28 32c4-5 10-5 13 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <g class="sticker" transform="translate(315 278) rotate(7 50 50)">
+    <circle cx="50" cy="50" r="38" fill="#ffd400" class="outline" />
+    <ellipse cx="38.75" cy="45" rx="4" ry="5.75" fill="#121212" />
+    <ellipse cx="61.25" cy="45" rx="4" ry="5.75" fill="#121212" />
+    <path d="M35 57.5Q50 71.25 65 57.5" fill="none" class="outline" />
+  </g>
+  <g class="sticker" transform="translate(420 302) rotate(-12 50 50)">
+    <path d="M38 56 35 82c0 7 30 7 30 0l-3-26z" fill="#fff3dc" class="outline" />
+    <path d="M12 54c0-34 76-34 76 0 0 5-76 5-76 0z" fill="#ff2d3d" class="outline" />
+    <circle cx="32" cy="38" r="6" fill="#fff" /><circle cx="54" cy="30" r="5" fill="#fff" /><circle cx="70" cy="44" r="5.5" fill="#fff" />
+    <ellipse cx="45" cy="68" rx="2" ry="3" fill="#121212" /><ellipse cx="55" cy="68" rx="2" ry="3" fill="#121212" />
+  </g>
+  <g class="sticker" transform="translate(528 283) rotate(13 50 50)">
+    <path d="M50 8 61 33l27 3-20 18 6 27-24-14-24 14 6-27L12 36l27-3z" fill="#ff7ad9" class="outline" />
+    <ellipse cx="43.7" cy="47.2" rx="2.2" ry="3.2" fill="#121212" /><ellipse cx="56.3" cy="47.2" rx="2.2" ry="3.2" fill="#121212" />
+    <path d="M41.6 54.2Q50 61.2 58.4 54.2" fill="none" stroke="#121212" stroke-width="2.24" stroke-linecap="round" />
+  </g>
+  <g class="sticker" transform="translate(642 303) rotate(-7 50 50)">
+    <rect x="44" y="62" width="12" height="30" rx="5" fill="#f2c27b" class="outline" />
+    <path d="M28 24a14 14 0 0 1 14-14h16a14 14 0 0 1 14 14v42H28z" fill="#ff3b5c" class="outline" />
+    <path d="M37 24v32m13-36v34" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".65" />
+  </g>
+  <g class="sticker" transform="translate(758 276) rotate(6 50 50)">
+    <g class="outline" fill="#fff">
+      <ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(0 50 50)" />
+      <ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(45 50 50)" />
+      <ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(90 50 50)" />
+      <ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(135 50 50)" />
+      <ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(180 50 50)" />
+      <ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(225 50 50)" />
+      <ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(270 50 50)" />
+      <ellipse cx="50" cy="24" rx="11" ry="18" transform="rotate(315 50 50)" />
+    </g>
+    <circle cx="50" cy="50" r="17" fill="#ffd400" class="outline" />
+    <ellipse cx="44.4" cy="47.5" rx="2" ry="2.9" fill="#121212" /><ellipse cx="55.6" cy="47.5" rx="2" ry="2.9" fill="#121212" />
+    <path d="M42.6 53.7Q50 59.9 57.4 53.7" fill="none" stroke="#121212" stroke-width="1.98" stroke-linecap="round" />
+  </g>
+  <g class="sticker" transform="translate(875 298) rotate(-15 50 50)">
+    <circle cx="50" cy="50" r="26" fill="#a35bff" class="outline" />
+    <path d="M12 62c-6-8 18-22 40-28s46-6 48 4c1 6-9 13-24 19" fill="none" stroke="#121212" stroke-width="10" stroke-linecap="round" />
+    <path d="M12 62c-6-8 18-22 40-28s46-6 48 4c1 6-9 13-24 19" fill="none" stroke="#ff9d2e" stroke-width="5" stroke-linecap="round" />
+    <path d="M76 57c-14 6-40 12-56 9" fill="none" stroke="#121212" stroke-width="10" stroke-linecap="round" />
+    <path d="M76 57c-14 6-40 12-56 9" fill="none" stroke="#ff9d2e" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <g class="sticker" transform="translate(990 275) rotate(8 50 50)">
+    <path d="M11.5 74a38.5 38.5 0 0 1 77 0" fill="none" stroke="#ff2d3d" stroke-width="7" />
+    <path d="M18.5 74a31.5 31.5 0 0 1 63 0" fill="none" stroke="#ff9d2e" stroke-width="7" />
+    <path d="M25.5 74a24.5 24.5 0 0 1 49 0" fill="none" stroke="#ffd400" stroke-width="7" />
+    <path d="M32.5 74a17.5 17.5 0 0 1 35 0" fill="none" stroke="#2fd27a" stroke-width="7" />
+    <path d="M8 74A42 42 0 0 1 92 74H64A14 14 0 0 0 36 74Z" fill="none" class="outline" />
+    <path d="M4 78c0-8 8-12 14-8 2-6 12-6 14 2 6 0 8 8 2 10H8c-3 0-4-2-4-4zM62 78c0-8 8-12 14-8 2-6 12-6 14 2 6 0 8 8 2 10H66c-3 0-4-2-4-4z" fill="#fff" class="outline" />
+  </g>
+  <g class="sticker" transform="translate(1100 300) rotate(11 50 50)">
+    <circle cx="50" cy="50" r="38" fill="#161616" class="outline" />
+    <circle cx="57" cy="41" r="15" fill="#fff" />
+    <circle cx="57" cy="36" r="4" fill="none" stroke="#161616" stroke-width="2.8" />
+    <circle cx="57" cy="45" r="5" fill="none" stroke="#161616" stroke-width="2.8" />
+    <path d="M26 34c3-6 8-10 14-12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".55" />
+  </g>
+  <g class="sticker" transform="translate(1210 278) rotate(-9 50 50)">
+    <path d="M59 8 23 56h22l-8 36 40-52H55z" fill="#ffe14d" class="outline" />
+  </g>
+  <g class="sticker" transform="translate(1310 300) rotate(12 50 50)">
+    <path d="M10 50c12-22 28-22 40-12 12-10 28-10 40 12-12 26-68 26-80 0z" fill="#ff2d3d" class="outline" />
+    <path d="M22 50c14-5 42-5 56 0-10 12-46 12-56 0z" fill="#4a0b18" />
+    <path d="M30 49h40v4c-13 2-27 2-40 0z" fill="#fff" />
+    <path d="M42 55c4 14 18 14 20 0" fill="#ff8fb3" class="outline" />
+  </g>
+</svg>
